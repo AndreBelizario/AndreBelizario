@@ -19,6 +19,6 @@ Estudiante de **Ciberseguridad** en el Instituto San Ignacio de Loyola (ISIL), d
 - The Weekend Hack 2024, IEEE Computer Society (talleres de ciberseguridad y CTF)
 
 ## Contacto
-- LinkedIn: www.linkedin.com/in/andrebelizario-2a7a20452
+- LinkedIn: www.linkedin.com/in/andrefbelizario
 - Correo: andrefabrisiobelizariocapcha@gmail.com
 
